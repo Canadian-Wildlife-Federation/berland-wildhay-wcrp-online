@@ -1,12 +1,15 @@
-
-
 # Acknowledgements and References {-}
+
+## Acknowledgements
+
+CWF recognizes that the lands and waters that form the basis of this plan are the traditional territory of the Cree, Dene (including Dane-zaa and Dëne Sųłiné), Nakoda (Stoney), Saulteaux, Sekani, and Métis Peoples. Members of the planning team (Appendix B) are passionate about the conservation and restoration of freshwater ecosystems and the species they support, and contributed feedback, guidance, and knowledge.  Accessibility models were inspired by fish-passage prioritization approaches developed by British Columbia’s Fish Passage Technical Working Group.  
+
 
 ## Recommended Citation {-}
 
 Mazany-Wright, N, F. Montgomery, B. Rebellato, and N. W. R. Lapointe. 2026. Berland-Wildhay watershed connectivity restoration plan. Canadian Wildlife Federation. Ottawa, Ontario, Canada. 
 
-## Acknowledgements {-}
+
 
 ## References  {-}
 

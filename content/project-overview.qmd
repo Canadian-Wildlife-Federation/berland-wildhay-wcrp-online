@@ -4,7 +4,7 @@
 
 ## Purpose {-}
 
-This connectivity project was developed in partnership with the Canadian Wildlife Federation, Alberta Environment and Parks (AEP) and the Athabasca Watershed Council. The purpose of the Berland-Wildhay Watershed Connectivity Restoration Plan (WCRP) is to 
+This connectivity project was developed in partnership with the Canadian Wildlife Federation, Alberta Environment and Parks (AEP) and the Athabasca Watershed Council. The purpose of the Berland-Wildhay Watershed Connectivity Restoration Plan (WCRP) is to
 1) build collaborative partnerships within the Berland-Wildhay; 
 2) improve understanding of habitat connectivity for Arctic Grayling (*Thymallus arcticus*), Bull Trout (*Salvelinus confluentus*), Mountain Whitefish (*Prosopium williamsoni*), and Athabasca Rainbow Trout (*Oncorhynchus mykiss*) in the Berland and Wildhay watersheds; and, 
 3) inform efforts to close knowledge gaps and plan and prioritize field assessments and restoration.  
@@ -13,7 +13,8 @@ Local data and knowledge are combined with connectivity modelling to estimate cu
 
 This information is also used to inform and plan restoration efforts. Structure rankings inform restoration prioritization by summarizing what is known about fragmentation and showing the relative amount of habitat upstream of each barrier. Actual prioritization of restoration activities is a social decision that requires additional information, including the quality and condition of upstream habitat, the cultural importance of different areas within the watershed, and the costs and logistics of addressing each barrier relative to the ecological benefits of doing so.  
 
-As knowledge gaps are closed and barriers are addressed, this plan is revised to summarize progress and provide updated estimates of connectivity status and the status and relative importance of remaining structures. 
+As knowledge gaps are closed and barriers are addressed, this plan is revised to summarize progress and provide updated estimates of connectivity status and the status and relative importance of remaining structures.
+
 
 ## Vision Statement {-}
 
