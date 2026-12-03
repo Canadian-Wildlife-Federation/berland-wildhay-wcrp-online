@@ -8,8 +8,8 @@ No non-actionable barriers were identified through the implementation of this WC
 ## Data-deficient Barriers {-}
 
 ```{r}
-#| label: table-3
-#| tbl-cap: "Table 3: Structures in Berland and Wildhay watersheds that have been assessed for fish passage for cold-water salmonids as of July 2026, but either require an additional in-depth fish-passage assessment to confirm the passability status or a habitat assessment to confirm upstream habitat values."
+#| label: table-2
+#| tbl-cap: "Table 2: Structures in Berland and Wildhay watersheds that have been assessed for fish passage for cold-water salmonids as of July 2026, but either require an additional in-depth fish-passage assessment to confirm the passability status or a habitat assessment to confirm upstream habitat values."
 #| warning: false
 #| echo: false
 source("Rscripts/table_formatting.R")
@@ -29,8 +29,8 @@ ft
 ## Excluded Structures {-}
 
 ```{r}
-#| label: table-4
-#| tbl-cap: "Table 4: Structures in Berland and Wildhay watersheds that are excluded from further consideration in subsequent ranking and work planning because the structure is not present, is confirmed passable (e.g., bridge), or has no habitat upstream for cold-water salmonids."
+#| label: table-3
+#| tbl-cap: "Table 3: Structures in Berland and Wildhay watersheds that are excluded from further consideration in subsequent ranking and work planning because the structure is not present, is confirmed passable (e.g., bridge), or has no habitat upstream for cold-water salmonids."
 #| warning: false
 #| echo: false
 source("Rscripts/table_formatting.R")

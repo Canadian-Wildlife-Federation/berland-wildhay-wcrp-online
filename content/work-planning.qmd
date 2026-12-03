@@ -13,8 +13,8 @@ Model ranks provide only limited information on the relative value of rehabilita
 ## Priority Barriers
 
 ```{r}
-#| label: table-2
-#| tbl-cap: "Table 2: Structures in the Berland and Wildhay watersheds that are confirmed as barriers to fish passage for cold-water salmonids with confirmed habitat upstream, as of July 2026. Habitat gain represents the amount (km) of habitat upstream of that barrier to the next structure that will be reconnected for cold-water salmonids if that barrier is addressed. "
+#| label: table-1
+#| tbl-cap: "Table 1: Structures in the Berland and Wildhay watersheds that are confirmed as barriers to fish passage for cold-water salmonids with confirmed habitat upstream, as of July 2026. Habitat gain represents the amount (km) of habitat upstream of that barrier to the next structure that will be reconnected for cold-water salmonids if that barrier is addressed. "
 #| warning: false
 #| echo: false
 source("Rscripts/table_formatting.R")

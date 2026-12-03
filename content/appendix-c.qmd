@@ -1,7 +1,7 @@
 # Appendix C - Strategies and Actions {-}
 
 ```{r}
-#| label: table-y
+#| label: table-5
 #| tbl-cap: "Strategies and actions for the Berland-Wildhay WCRP."
 #| warning: false
 #| echo: false

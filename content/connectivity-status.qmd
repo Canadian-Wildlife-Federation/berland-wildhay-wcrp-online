@@ -1,11 +1,13 @@
 
 
 # Connectivity Status Results   {-}
-In the Berland and Wildhay watersheds, X km of cold-water salmonids habitat are currently connected to the ocean and X km are disconnected from it. This means that X% of the X km of total habitat is connected. 
+
+In the Berland and Wildhay watersheds, 2,318.58 km of cold-water salmonids habitat are currently connected to the ocean and 1,389.6 km are disconnected from it. This means that 62.5 % of the 3,708.18 km of total habitat is connected. 
+
 
 ## Structure Count  {-}
 
-In the Berland and Wildhay watersheds, X structures potentially disconnect cold-water salmonids habitat.  
+In the Berland and Wildhay watersheds, 803 structures potentially disconnect cold-water salmonids habitat.
 
 
 ## Map  {-}
@@ -16,10 +18,6 @@ In the Berland and Wildhay watersheds, X structures potentially disconnect cold-
 ## Habitat Accumulation Curve {-}
 
 ![Figure 2: Habitat Accumulation Curve (HAC) showing structures in the Berland and Wildhay watersheds as of July 2026. Structures are ranked based on how much (km) habitat for cold-water salmonids is upstream. The y-axis represents the cumulative amount of potential habitat gain (km). Habitat upstream of unassessed structures is considered disconnected until field assessments are completed.](images/BW_HAC.png)
-
-## Habitat Accumulation Summary Table  {-}
-
-Table 1: Labelled structures in the Habitat Accumulation Curve (Figure 2), their rank, and upstream habitat for cold-water salmonids in Berland and Wildhay watersheds. Habitat gain represents the amount (km) of habitat upstream of that structure to the next structure and depicts the potential gain in habitat if passage at that structure was restored.  
 
 
 ## Goals {-}

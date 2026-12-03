@@ -4,8 +4,8 @@
 
 
 ```{r}
-#| label: table-5
-#| tbl-cap: "Table 5: Berland-Wildhay WCRP planning team members. Planning team members contributed to the development of this plan by participating in scoping and planning meetings, and reviewing documents and data."
+#| label: table-4
+#| tbl-cap: "Table 4: Berland-Wildhay WCRP planning team members. Planning team members contributed to the development of this plan by participating in scoping and planning meetings, and reviewing documents and data."
 #| warning: false
 #| echo: false
 source("Rscripts/table_formatting.R")
