@@ -23,7 +23,7 @@ library("flextable")
 data <- read.csv(
   "data/BW_Tables(Priority Barriers).csv",
   check.names = FALSE,
-  fileEncoding = "Windows-1252"
+  fileEncoding = "UTF-8-BOM"
 )
 ft <- flextable(data)
 ft <- format_flextable(ft)

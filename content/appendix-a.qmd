@@ -18,7 +18,7 @@ library("flextable")
 data <- read.csv(
   "data/BW_Tables(DD).csv",
   check.names = FALSE,
-  fileEncoding = "Windows-1252"
+  fileEncoding = "UTF-8-BOM"
 )
 ft <- flextable(data)
 ft <- format_flextable(ft)
@@ -39,7 +39,7 @@ library("flextable")
 data <- read.csv(
   "data/BW_Tables(Excluded Structures).csv",
   check.names = FALSE,
-  fileEncoding = "Windows-1252"
+  fileEncoding = "UTF-8-BOM"
 )
 ft <- flextable(data)
 ft <- format_flextable(ft)
