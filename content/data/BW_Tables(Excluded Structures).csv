@@ -1,18 +1,18 @@
-﻿Site ID ,Structure Type,Structure List Status,Reason
-7b21bd9f-34ab-49ff-ad1b-8ec10446999f ,None,Excluded Structure,No structure present
-5dc8c44a-db2c-4d41-b6a5-4673ecc27740 ,None,Excluded Structure,No structure present
-3e19818f-a15d-47db-86f9-fe91085b2042 ,None,Excluded Structure,No structure present
-0c348096-5b9b-4750-9e49-0875dab12690 ,None,Excluded Structure,No structure present
-a6bb0989-2508-4e0c-bb79-21357a465e16 ,None,Excluded Structure,No structure present
+﻿Site ID,Structure Type,Structure List Status,Reason
+7b21bd9f-34ab-49ff-ad1b-8ec10446999f,None,Excluded Structure,No structure present
+5dc8c44a-db2c-4d41-b6a5-4673ecc27740,None,Excluded Structure,No structure present
+3e19818f-a15d-47db-86f9-fe91085b2042,None,Excluded Structure,No structure present
+0c348096-5b9b-4750-9e49-0875dab12690,None,Excluded Structure,No structure present
+a6bb0989-2508-4e0c-bb79-21357a465e16,None,Excluded Structure,No structure present
 2bc64532-018c-4cc6-a9cb-e1ab3b631ea0,None,Excluded Structure,No structure present
 5a3d69f5-9ca2-43b5-9466-192e68f21912,None,Excluded Structure,No structure present
 882d1bc5-fcab-430c-9a01-4e5da05142cf,None,Excluded Structure,No structure present
 b400bdd1-6f9f-4435-909d-762d1d14429a,None,Excluded Structure,No structure present
 bc916c51-8601-4733-bcda-af618c0c5644,None,Excluded Structure,No structure present
 d42716d9-991d-4abe-bd92-6d37970e9d74,None,Excluded Structure,No structure present
-9a0a4ca4-7de0-4697-ad88-ed9aae31ce9c ,Closed-bottom Structure,Excluded Structure,No upstream habitat
+9a0a4ca4-7de0-4697-ad88-ed9aae31ce9c,Closed-bottom Structure,Excluded Structure,No upstream habitat
 f6298c56-51a5-42a3-b05e-b2f073985471,Closed-bottom Structure,Excluded Structure,No upstream habitat
-34f5fc6b-3835-4990-9cf4-31326160659a ,Open-bottom Bridge,Excluded Structure,Passable
+34f5fc6b-3835-4990-9cf4-31326160659a,Open-bottom Bridge,Excluded Structure,Passable
 8805d38b-0bb5-47b1-b49e-31d7821dade1,Closed-bottom Structure,Excluded Structure,Passable
 b42f9a4b-e69e-4970-9c60-53b114136947,Closed-bottom Structure,Excluded Structure,Passable
 0f383419-8445-4ccd-8e89-cf69318cbbf1 ,Closed-bottom Structure,Excluded Structure,Passable
