@@ -1,7 +1,7 @@
 
-
 # Connectivity Status Results   {-}
 
+## Current Connectivity Status  {-}
 In the Berland and Wildhay watersheds, 2,318.58 km of cold-water salmonids habitat are currently connected to the ocean and 1,389.6 km are disconnected from it. This means that 62.5 % of the 3,708.18 km of total habitat is connected. 
 
 
@@ -20,11 +20,4 @@ In the Berland and Wildhay watersheds, 803 structures potentially disconnect col
 ![Figure 2: Habitat Accumulation Curve (HAC) showing structures in the Berland and Wildhay watersheds as of July 2026. Structures are ranked based on how much (km) habitat for cold-water salmonids is upstream. The y-axis represents the cumulative amount of potential habitat gain (km). Habitat upstream of unassessed structures is considered disconnected until field assessments are completed.](images/BW_HAC.png)
 
 
-## Goals {-}
-
-The planning group was reminded to develop goals that are SMART (specific, measurable, achievable, results-oriented and time-bound. To move beyond the status quo of 86.4% connectivity, after some discussion, the group agreed to the following proposed Goals: 
-
- - By 2027, the proportion of linear habitat accessible to Coldwater Salmonids in the Berland-Wildhay Watershed will increase from 86.4% to 90%.  
-
- - By 2032, the proportion of linear habitat accessible to Coldwater Salmonids in the Berland-Wildhay Watershed will increase from 86.4% to 95%. 
 
